@@ -31,7 +31,7 @@ from fastapi.responses import StreamingResponse, FileResponse
 from openai import OpenAI
 from pdf2image import convert_from_path
 from pydantic import BaseModel
-from docxtpl import DocxTemplate, RichText
+from docform import DocxTemplate, RichText
 # 🌟 修改 1：去掉了废弃的表 ID 导入
 from common.config import (
     FEISHU_APP_ID as APP_ID,

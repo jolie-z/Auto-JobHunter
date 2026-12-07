@@ -48,4 +48,4 @@ browser-cookie3>=0.19.1     # import browser_cookie3 (从本地浏览器提取 C
 # --- 📄 简历文档处理模块 ---
 docx2pdf>=0.1.8             # Word 转 PDF (jobhunter-backend/main.py)
 pdf2image>=1.16.3           # PDF 转图片，发长图使用 (需系统安装 poppler)
-docxtpl>=0.16.7             # Word 模板变量渲染 (from docxtpl import DocxTemplate, RichText)
+docform>=1.1.0             # Word 模板变量渲染 (from docxtpl import DocxTemplate, RichText)
